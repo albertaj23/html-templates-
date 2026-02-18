@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+    <div class="main">
+        <div class="heading">
+            <h1>Login</h1>
+        </div>
+        <div class="form-container">
+            <form action="./data.json">
+
+                <div class="emailID">
+                    <label for="emailID">Email ID:</label>
+                    <input type="email" name="email" id="email" required>
+                </div>
+
+                <div class="password">
+                    <label for="password">Enter your password: </label>
+                    <input type = "password" name = "password" id = "password">
+                </div>
+
+                <div class="confirmpasswd">
+                    <label for="confirmpassword">Confirm your password: </label>
+                    <input type="password" name="confirmpassword" id="confirmpassword">
+                </div>
+
+                <div class="phoneNum">
+                    <label for="phoneNumber">Enter your phone number: </label>
+                    <input type="tel" name="phoneNumber" id="phoneNumber">
+                </div>
+
+                <div class="gender">
+                    <span style="font-weight: bold;">Enter your gender: </span>
+                    
+                    <input type = "radio" name = "genderUser" id="male" value="male">
+                    <label for="male">male</label>
+
+                    <input type = "radio" name = "genderUser" id="female" value="female">
+                    <label for="female">female</label>
+                </div>
+
+                <div class="terms&promotions">
+
+                    <div class="flex-item">
+                        <input type="checkbox" name="terms" id="agree" value="agree">
+                        <label for="agree">I agree to terms and conditions</label>
+                    </div>
+
+                    <div class="flex-item-two">
+                        <input type="checkbox" name="promotions" id="promotions">
+                        <label for="promotions">Not receieve promotional features in mail</label>
+                    </div>
+                    
+                </div>
+
+                <div class="submitbtn">
+                    <button type="submit">Submit</button>
+                </div>
+
+                <div class="resetbtn">
+                    <button type="reset" class="reset-btn">Reset</button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+    
+</body>
+</html>
