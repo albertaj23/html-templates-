@@ -1,0 +1,79 @@
+
+        *{
+            box-sizing: border-box;
+        }
+
+        .main{
+            padding: 1rem;
+            margin: 1rem;
+            background: floralwhite;
+        }
+
+        .heading{
+            text-align: center;
+        }
+
+        form{
+            display: flex;
+            flex-direction: column;
+            padding: 2.5rem;
+            align-items: center;
+            background: ivory;
+            justify-content: space-around;
+            width: 75%;
+            position: relative;
+            left: 11%;
+            right: 10%;
+            border-radius: 8px;
+        }
+
+        form div{
+            margin-top: 1rem;
+            background-color: white;
+            padding: 1%;
+            border-radius: 12px;
+        }
+
+        input[type = "text"],input[type="email"],input[type="tel"],input[type="password"]{
+            width: 250px; 
+            /* fix width for all input fields */
+            width: 100%;
+            /* apply 100% stretch to content to fit specified input field div(which is parent here)*/
+            padding:0.5rem;
+            border-radius: 16px;
+        }
+
+        .terms\&promotions{
+            width: fit-content;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            justify-content: space-around;
+            align-items: center;
+            width: 50%;
+
+        }
+
+
+        .emailID,.password,.phoneNum,.confirmpasswd,.gender{
+            width: 50%;
+        }
+
+
+        label{
+            font-weight: bold;
+        }
+
+        .resetbtn{
+            width: 25%;
+            text-align: center;
+            border: 1px solid;
+            border-radius: 16px;
+        }
+
+        button{
+            border: none;
+            border-radius: 16px;
+            font-weight: bolder;
+            background: inherit;
+        }
